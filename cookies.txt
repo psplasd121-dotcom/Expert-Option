@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+expertoption.com	TRUE	/	FALSE	1999999999	profileSessionKey	15761580-bbf4-11f0-b2f0-a3dab682e4b4
+expertoption.com	TRUE	/	FALSE	1999999999	click_url	expertoption.com%252F
+.expertoption.com	TRUE	/	FALSE	1999999999	isWeb	1
+.expertoption.com	TRUE	/	FALSE	1999999999	language	en
+expertoption.com	TRUE	/	FALSE	1999999999	isWeb	1
+expertoption.com	TRUE	/	FALSE	1999999999	language	en
+

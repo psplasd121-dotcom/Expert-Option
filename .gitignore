@@ -1,0 +1,5 @@
+# ignore nothing
+!*
+
+# ignore hts-cache folder
+hts-cache/
