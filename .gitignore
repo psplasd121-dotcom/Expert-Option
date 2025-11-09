@@ -1,5 +1,6 @@
-# ignore nothing
-!*
-
-# ignore hts-cache folder
-hts-cache/
+node_modules/
+.DS_Store
+*.log
+*.zip
+.idea/
+.vscode/
